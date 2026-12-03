@@ -1,5 +1,5 @@
 # TestCollab
-Descriere scrisa de Elev B.
+Descriere comuna: proiect de test pentru colaborare in Git.
 Linie adaugata de Duminica Valeriu (Elev B).
 
 ## Echipa
