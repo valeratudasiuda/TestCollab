@@ -1,5 +1,5 @@
 # TestCollab
-Acesta este un proiect de test pentru a exersa colaborarea in Git.
+Descriere scrisa de Elev A.
 Linie adaugata de Duminica Valeriu (Elev B).
 
 ## Echipa
